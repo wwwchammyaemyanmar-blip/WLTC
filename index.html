@@ -1,14 +1,25 @@
 <!DOCTYPE html>
 <html lang="my">
+
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#0d47a1">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color"
+          content="#0d47a1">
+
+    <meta name="description"
+          content="WLTC Student Records App">
+
+    <link rel="manifest"
+          href="manifest.json">
+
+    <link rel="stylesheet"
+          href="style.css">
 
     <title>WLTC</title>
-
-    <link rel="manifest" href="manifest.json">
-    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
@@ -79,7 +90,6 @@
 
     </section>
 
-
     <section class="list-card">
 
         <h2>ကျောင်းသားစာရင်း</h2>
@@ -99,107 +109,13 @@
 
 <script src="app.js"></script>
 
-</body>
-</html><!DOCTYPE html>
-<html lang="my">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#0d47a1">
-
-    <title>WLTC</title>
-
-    <link rel="manifest" href="manifest.json">
-    <link rel="stylesheet" href="style.css">
-</head>
-
-<body>
-
-<header>
-    <h1>WLTC</h1>
-    <p>Student Records</p>
-</header>
-
-<main>
-
-    <section class="form-card">
-
-        <h2 id="formTitle">ကျောင်းသားအသစ်ထည့်ရန်</h2>
-
-        <input type="hidden" id="editIndex">
-
-        <label>အမှတ်စဉ်</label>
-        <input type="number" id="studentNo">
-
-        <label>သင်တန်းသားအမည်</label>
-        <input type="text" id="studentName">
-
-        <label>အတန်း</label>
-        <input type="text" id="className">
-
-        <label>မိဘအမည်</label>
-        <input type="text" id="parentName">
-
-        <label>မွေးသက္ကရာဇ်</label>
-        <input type="date" id="birthDate">
-
-        <label>ကျား/မ</label>
-        <select id="gender">
-            <option value="">ရွေးချယ်ပါ</option>
-            <option value="ကျား">ကျား</option>
-            <option value="မ">မ</option>
-        </select>
-
-        <label>ဖုန်းနံပါတ်</label>
-        <input type="tel" id="phone">
-
-        <label>နေရပ်လိပ်စာ</label>
-        <textarea id="address"></textarea>
-
-        <label>ဘာသာရပ်</label>
-        <input type="text" id="subject">
-
-        <label>သင်တန်းစတင်ရက်</label>
-        <input type="date" id="startDate">
-
-        <label>သင်တန်းပြီးဆုံးရက်</label>
-        <input type="date" id="endDate">
-
-        <label>သင်တန်းကြေး</label>
-        <input type="number" id="fee" placeholder="ဥပမာ - 50000">
-
-        <label>မှတ်ချက်</label>
-        <textarea id="note"></textarea>
-
-        <button onclick="saveStudent()" class="save-btn">
-            သိမ်းမည်
-        </button>
-
-        <button onclick="clearForm()" class="cancel-btn">
-            ရှင်းမည်
-        </button>
-
-    </section>
-
-
-    <section class="list-card">
-
-        <h2>ကျောင်းသားစာရင်း</h2>
-
-        <input
-            type="search"
-            id="search"
-            placeholder="ကျောင်းသားအမည် / အတန်း / ဖုန်း ရှာရန်..."
-            oninput="displayStudents()"
-        >
-
-        <div id="studentList"></div>
-
-    </section>
-
-</main>
-
-<script src="app.js"></script>
+<script>
+if ("serviceWorker" in navigator) {
+    window.addEventListener("load", () => {
+        navigator.serviceWorker.register("service-worker.js");
+    });
+}
+</script>
 
 </body>
 </html>
