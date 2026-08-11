@@ -1,7 +1,7 @@
 {
   "name": "WLTC",
   "short_name": "WLTC",
-  "description": "WLTC Student Records",
+  "description": "WLTC Student Records App",
   "start_url": "/WLTC/",
   "scope": "/WLTC/",
   "display": "standalone",
