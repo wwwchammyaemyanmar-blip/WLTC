@@ -1,0 +1,133 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, "Noto Sans Myanmar", sans-serif;
+    background: #f1f5f9;
+    color: #222;
+}
+
+header {
+    background: #0d47a1;
+    color: white;
+    text-align: center;
+    padding: 22px 10px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 30px;
+}
+
+header p {
+    margin: 5px 0 0;
+}
+
+main {
+    width: 100%;
+    max-width: 800px;
+    margin: auto;
+    padding: 15px;
+}
+
+.form-card,
+.list-card {
+    background: white;
+    padding: 18px;
+    margin-bottom: 18px;
+    border-radius: 15px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+h2 {
+    margin-top: 0;
+    color: #0d47a1;
+}
+
+label {
+    display: block;
+    margin-top: 13px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 9px;
+    font-size: 16px;
+    background: white;
+}
+
+textarea {
+    min-height: 80px;
+    resize: vertical;
+}
+
+button {
+    border: none;
+    border-radius: 9px;
+    padding: 13px 18px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.save-btn {
+    width: 100%;
+    margin-top: 20px;
+    background: #0d47a1;
+    color: white;
+}
+
+.cancel-btn {
+    width: 100%;
+    margin-top: 8px;
+    background: #e2e8f0;
+    color: #222;
+}
+
+#search {
+    margin-bottom: 15px;
+}
+
+.student-card {
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 15px;
+    margin-bottom: 12px;
+    background: #fafafa;
+}
+
+.student-card h3 {
+    margin-top: 0;
+    color: #0d47a1;
+}
+
+.student-card p {
+    margin: 7px 0;
+    line-height: 1.5;
+}
+
+.edit-btn {
+    background: #ff9800;
+    color: white;
+    margin-top: 8px;
+    margin-right: 5px;
+}
+
+.delete-btn {
+    background: #d32f2f;
+    color: white;
+    margin-top: 8px;
+}
+
+.empty {
+    text-align: center;
+    color: #777;
+    padding: 20px;
+}
