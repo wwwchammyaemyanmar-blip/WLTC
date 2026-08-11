@@ -2,21 +2,24 @@
   "name": "WLTC",
   "short_name": "WLTC",
   "description": "WLTC Student Records",
-  "start_url": "./index.html",
+  "start_url": "/WLTC/",
+  "scope": "/WLTC/",
   "display": "standalone",
   "background_color": "#f1f5f9",
   "theme_color": "#0d47a1",
   "orientation": "portrait",
   "icons": [
     {
-      "src": "icon-192.png",
+      "src": "/WLTC/icon-192.png",
       "sizes": "192x192",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any maskable"
     },
     {
-      "src": "icon-512.png",
+      "src": "/WLTC/icon-512.png",
       "sizes": "512x512",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any maskable"
     }
   ]
 }
